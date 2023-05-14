@@ -16,14 +16,14 @@ I used MacPorts: https://www.macports.org
 Package install example: sudo port install nasm zlib
 
 Open Terminal (Applications -> Utilities -> Terminal)
-# Identify a location to store source code repositories, and create if necessary
+Identify a location to store source code repositories, and create if necessary
 mkdir -p /path/to/some/repo/parent/dir   
-# Change into that directory
+Change into that directory
 cd /path/to/some/repo/parent/dir
 
-# Clone the repository. You shouldn't need a github account unless/until you intend to upload changes 
+Clone the repository. You shouldn't need a github account unless/until you intend to upload changes 
 git clone https://github.com/ays7/chicken.git
-# additional steps (add files from embedded libjpeg-turbo repo):
+additional steps (add files from embedded libjpeg-turbo repo):
 cd chicken
 git submoodule init
 git submodule update
