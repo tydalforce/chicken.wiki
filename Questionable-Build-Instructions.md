@@ -25,7 +25,7 @@ Clone the repository. You shouldn't need a github account unless/until you inten
 `git clone https://github.com/ays7/chicken.git`  
 additional steps (add files from embedded libjpeg-turbo repo):  
 `cd chicken`  
-`git submoodule init`  
+`git submodule init`  
 `git submodule update`  
   
 Launch XCode  
